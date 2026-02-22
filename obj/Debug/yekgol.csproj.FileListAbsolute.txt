@@ -1,0 +1,10 @@
+C:\Users\kocak\source\repos\yekgol\yekgol\obj\Debug\yekgol.csproj.AssemblyReference.cache
+C:\Users\kocak\source\repos\yekgol\yekgol\obj\Debug\yekgol.Form1.resources
+C:\Users\kocak\source\repos\yekgol\yekgol\obj\Debug\yekgol.Properties.Resources.resources
+C:\Users\kocak\source\repos\yekgol\yekgol\obj\Debug\yekgol.csproj.GenerateResource.cache
+C:\Users\kocak\source\repos\yekgol\yekgol\obj\Debug\yekgol.csproj.CoreCompileInputs.cache
+C:\Users\kocak\source\repos\yekgol\yekgol\bin\Debug\yekgol.exe.config
+C:\Users\kocak\source\repos\yekgol\yekgol\bin\Debug\yekgol.exe
+C:\Users\kocak\source\repos\yekgol\yekgol\bin\Debug\yekgol.pdb
+C:\Users\kocak\source\repos\yekgol\yekgol\obj\Debug\yekgol.exe
+C:\Users\kocak\source\repos\yekgol\yekgol\obj\Debug\yekgol.pdb
